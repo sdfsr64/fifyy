@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Timer Speed Lab (local PoC)",
+  "version": "1.0.0",
+  "description": "Local proof-of-concept for studying timer manipulation. Works only on localhost test pages.",
+  "permissions": ["scripting", "activeTab"],
+  "host_permissions": ["http://localhost/*", "http://127.0.0.1/*"],
+  "content_scripts": [
+    {
+      "matches": ["http://localhost/*", "http://127.0.0.1/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Timer Speed Lab"
+  }
+}

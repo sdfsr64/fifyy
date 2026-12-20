@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Countdown Timer</title>
+</head>
+<body>
+  <h1>Countdown</h1>
+  <p id="timer">3</p>
+
+  <script>
+    let seconds = 3;
+    const display = document.getElementById("timer");
+
+    const timer = setInterval(() => {
+      seconds--;
+      display.textContent = seconds > 0 ? seconds : "Time's up!";
+
+      if (seconds === 0) {
+        clearInterval(timer);
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
