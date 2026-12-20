@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font: 14px system-ui, sans-serif; width: 230px; padding: 12px; }
+    label { display: block; margin: 10px 0 4px; }
+    select { width: 100%; }
+    p { color: #555; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <strong>Timer Speed Lab</strong>
+  <label for="speed">Speed multiplier</label>
+  <select id="speed">
+    <option value="0.25">0.25&times; (4&times; slower)</option>
+    <option value="1" selected>1&times; (normal)</option>
+    <option value="10">10&times; faster</option>
+    <option value="100">100&times; faster</option>
+  </select>
+  <p>Open a localhost test page, pick a speed, then reload the page.</p>
+  <script src="popup.js"></script>
+</body>
+</html>
